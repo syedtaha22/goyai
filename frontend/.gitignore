@@ -41,3 +41,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 *.png
+
+# written by scripts/copy-runtime.mjs
+/public/ort/
+/public/pictograms/manifest.json

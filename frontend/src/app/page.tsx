@@ -45,6 +45,11 @@ export default function Home() {
   const [layout, setLayout] = useState<"phone" | "portrait" | "landscape">("landscape");
 
   useEffect(() => {
+    // Fetch the review page now, so that it opens without a network connection later.
+    router.prefetch("/review");
+  }, [router]);
+
+  useEffect(() => {
     const phoneQuery = window.matchMedia("(max-width: 767px)");
     const portraitQuery = window.matchMedia("(min-width: 768px) and (max-width: 1535px) and (orientation: portrait)");
     function updateLayout() {

@@ -4,7 +4,7 @@ import { ArrowLeftIcon, SpeakerIcon } from "@/components/Icons";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { fetchSuggestions } from "@/services/backend";
+import { fetchSuggestions } from "@/services/suggestions";
 import type { Tile } from "@/types/aac";
 
 type Suggestion = { urdu: string; english?: string | null };
