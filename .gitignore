@@ -81,5 +81,24 @@ Thumbs.db
 
 # --- Documents
 docs/
+
+# --- Next.js ---
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+/coverage
+/out/
+.pnpm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
 # --- Original pictogram PNG files ---
-/frontend/public/pictograms/**/*.png
+*.png
+
+# --- Written by scripts/copy-runtime.mjs ---
+/public/ort/
+/public/pictograms/manifest.json
